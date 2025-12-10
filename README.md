@@ -1,14 +1,14 @@
-🛍️ Fashion Store – E-Commerce Website
+# **🛍️ Fashion Store – E-Commerce Website**
 
 A simple and responsive front-end project built using HTML, CSS, and JavaScript.
 
-📌 Project Overview
+## **📌 Project Overview**
 
 Fashion Store is a front-end e-commerce interface designed to display product categories and product listings in a clean and user-friendly layout.
 This project showcases essential online shopping features, making it a great learning project for UI design and basic front-end development.
 
-✨ Features
-🔹 Navigation Bar
+## **✨ Features**
+### **🔹 Navigation Bar**
 
 Home
 
@@ -18,7 +18,7 @@ My Orders
 
 Add to Cart
 
-🔹 Category Section
+### **🔹 Category Section**
 
 Displays multiple shopping categories such as:
 
@@ -38,19 +38,19 @@ Beauty Products
 
 Each category is represented with high-quality images and a clean card-based layout.
 
-🔹 Dynamic Product Display
+### **🔹 Dynamic Product Display**
 
 Products are loaded dynamically using JavaScript into the main section.
 
-🔹 Marquee Sale Banner
+### **🔹 Marquee Sale Banner**
 
 A scrolling banner to highlight offers and promotions.
 
-🔹 Responsive UI
+### **🔹 Responsive UI**
 
 Layout adjusts to desktop and mobile screens for smooth user experience.
 
-🛠️ Technologies Used
+## **🛠️ Technologies Used**
 
 HTML5 – Page structure
 
@@ -58,7 +58,7 @@ CSS3 – Styling and layout
 
 JavaScript (ES6) – Dynamic content rendering
 
-📂 Project Setup
+## **📂 Project Setup**
 
 Clone the repository
 
@@ -70,7 +70,7 @@ Open the project folder
 Run the website by opening index.html in any browser
 
 
-🚀 Future Enhancements
+## **🚀 Future Enhancements**
 
 Add real product data
 
